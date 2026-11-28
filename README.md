@@ -14,7 +14,7 @@
 
 <h2 align="center">About Me</h1>
 <div align="center">
-I am a rising sophmore with a deep interest in technology and a predilection to solving complex problems. In continuing to study computer science, I've come to realize I seek to be at the intersection of software development and cybersecurity. As such, I am eager to start my journey into this field as a frontend/backend webdeveloper.
+I am a current university student with a deep interest in technology and a predilection to solving complex problems. In continuing to study computer science, I've come to realize I seek to be at the intersection of software development and cybersecurity. As such, I am eager to start my journey into this field as a frontend/backend webdeveloper.
 </div>
 <hr/>
 
@@ -24,8 +24,8 @@ I am a rising sophmore with a deep interest in technology and a predilection to 
 
 | Project                                         | Associated Skill         |
 |:-----------------------------------------------|:----------------------------:|
-| <a href="https://github.com/Pitfalls-100/Making_Pygit">Pygit (wyag)</a> | Version Control Fundamentals |
-| <a href="https://github.com/Pitfalls-100/Telegram_Bot_Script">Telgram Script</a> | Script Scheduling & API Integration | 
+| <a href="https://github.com/Pitfalls-100/e20-computer">E20 Computer</a> | Verilog & C++ Softcore Processor Design |
+| <a href="https://github.com/Pitfalls-100/xonotic_asps">Xonotic ASPS</a> | Developing a Network Packet Sniffer in Java | 
 | <a href="https://github.com/Pitfalls-100/Smart_Bottle_Base">Smart Bottle Base</a> | CrossPlatform Code Communication (Pi + Arduino) |
 | <a href="https://github.com/Pitfalls-100/SlinkyBot">SlinkyBot</a> | HTTP Post Requests & Software + Hardware Integration (Arduino + Sensors) |
 
@@ -36,7 +36,7 @@ I am a rising sophmore with a deep interest in technology and a predilection to 
 <br/>
 
 <div align="center">
-     <img alt="Icons of development tools and programming languages" src=https://go-skill-icons.vercel.app/api/icons?i=vscode,wsl,github,git,python,java,html,css />
+     <img alt="Icons of development tools and programming languages" src=https://go-skill-icons.vercel.app/api/icons?i=vscode,visualstudio,wsl,github,git,python,java,cpp />
 </div>
 <hr/>
 
