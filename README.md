@@ -1,5 +1,7 @@
 <!--<img src = "https://c.tenor.com/WuOwfnsLcfYAAAAC/star-wars-obi-wan-kenobi.gif" height = 1000 width = 1000 alt="ObiWan Kenobi Meme">-->
 
+<!--
+
 <div align="center">
      <a href=""> <!--Link to "Throwaway" using *mailto:...* -->
           <img alt="Badge that redirects to the developer's Gmail" src="https://img.shields.io/badge/Gmail-whitesmoke?style=for-the-badge&logo=gmail&logoColor=#E40046"/>
@@ -10,7 +12,7 @@
      <a href="">
           <img alt="Badge the redirects to the developer's Portfolio" src="https://img.shields.io/badge/Portfolio-333333?&style=for-the-badge&logo=todoist&logoColor=white"/>
      </a>
-</div>
+<!--</div>-->
 
 <h2 align="center">About Me</h1>
 <div align="center">
