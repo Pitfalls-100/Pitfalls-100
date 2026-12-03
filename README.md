@@ -1,17 +1,3 @@
-<!--<img src = "https://c.tenor.com/WuOwfnsLcfYAAAAC/star-wars-obi-wan-kenobi.gif" height = 1000 width = 1000 alt="ObiWan Kenobi Meme">
-
-<div align="center">
-     <a href=""> <!--Link to "Throwaway" using *mailto:...* -->
-          <img alt="Badge that redirects to the developer's Gmail" src="https://img.shields.io/badge/Gmail-whitesmoke?style=for-the-badge&logo=gmail&logoColor=#E40046"/>
-     </a>
-     <a href="https://www.linkedin.com/in/">
-          <img alt="Badge that redirects to the developer's LinkedIN"src="https://img.shields.io/badge/LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white"/>
-     </a>
-     <a href="">
-          <img alt="Badge the redirects to the developer's Portfolio" src="https://img.shields.io/badge/Portfolio-333333?&style=for-the-badge&logo=todoist&logoColor=white"/>
-     </a>
-</div>
-
 <h2 align="center">About Me</h1>
 <div align="center">
 I am a current university student with a deep interest in technology and a predilection to solving complex problems. In continuing to study computer science, I've come to realize I seek to be at the intersection of software development and cybersecurity. As such, I am eager to start my journey into this field as a frontend/backend webdeveloper.
