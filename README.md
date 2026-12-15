@@ -23,7 +23,7 @@ I am a current university student with an interest in technology and problem sol
 
 <!-- <div align="center">
      <img alt="Icons of development tools and programming languages" src=https://go-skill-icons.vercel.app/api/icons?i=vscode,visualstudio,wsl,github,git,python,java,cpp />
-</div> --> -->
+</div> -->
 <hr/>
 
 <div align="center">
