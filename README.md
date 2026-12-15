@@ -1,6 +1,6 @@
 <h2 align="center">About Me</h1>
 <div align="center">
-I am a current university student with a deep interest in technology and a predilection to solving complex problems. In continuing to study computer science, I've come to realize I seek to be at the intersection of software development and cybersecurity. As such, I am eager to start my journey into this field as a frontend/backend webdeveloper.
+I am a current university student with an interest in technology and problem solving. In continuing to study computer science, I've come to realize I like to work in the intersection of software development and cybersecurity (...and sometimes computer engineering). The projects I work on thus aim to reflect my interests in these fields when possible.
 </div>
 <hr/>
 
